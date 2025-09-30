@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<!-- Define que o documento segue no padrão Html-->
+<html lang="pt-BR">
+  <!-- Início do documento HTML, com idioma em português do Brasil-->
+<head>
+  <meta charset="UTF-8">
+  <!-- Define a codificação de caracteres como UTF-8 (suporte a acentos e caracteres especiais)-->
+  <title>Controle de Gastos Semanais</title>
+  <!-- Título da página que aparece na aba do navegador-->
+  <link rel="stylesheet" href="style.css">
+  <!-- Importa o arquivo externo do CSS para estilização da página-->
+</head>
+<body>
+  <!-- Início do corpo da página -->
+
+  <h1>Controle de Gastos Semanais</h1>
+  <!--Cabeçalho principal da página-->
+
+  <form id="formGastos">
+    <!-- Formulário para entrada de dados de gastos -->
+    <div id="inputsContainer"></div>
+    <!-- Container vazio que será preenchido dinamicamente pelo JavaScript com os campos de entrada -->
+    <button type="submit">Calcular</button>
+    <!-- Botão para enviar o formulário e dispara o cálculo -->
+  </form>
+
+  <div class="resultado" id="resultado"></div>
+  <!-- Container para exibir o resultado do cálculo (total. média, etc.)-->
+
+  <script src="script.js"></script>
+  <!-- Importa o arquivo externo do JavaScript que contém a lógica da aplicação-->
+</body>
+</html>

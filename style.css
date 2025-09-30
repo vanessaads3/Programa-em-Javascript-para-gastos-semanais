@@ -1,0 +1,115 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  /*Define a fonte padrão da página*/
+  background: linear-gradient(to right, #e0eafc, #cfdef3);
+  /*Aplica um gradiente de fundo suave*/
+  padding: 40px 20px;
+  /*Adiciona espaçamento ao redor do conteúdo*/
+  max-width: 600px;
+  /*Define a largura máxima do conteúdo*/
+  margin: auto;
+  /*Centraliza o conteúdo horizontalmente*/
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  /*Adiciona uma sombra sutil ao redor do conteúdo*/
+  border-radius: 12px;
+  /*Arredonda os cantos do contêiner*/
+
+}
+
+h1 {
+  text-align: center;
+  /*Centraliza o texto do cabeçalho*/
+  color: #34495e;
+  /*Define a cor do texto*/
+  font-size: 2em;
+  /*Define o tamanho da fonte*/
+  margin-bottom: 30px;
+  /*Adiciona espaçamento abaixo do cabeçalho*/
+}
+
+.input-group {
+  margin-bottom: 20px;
+  /*Adiciona espaçamento entre os grupos de entrada*/
+}
+
+label {
+  display: block;
+  /*Faz o rótulo ocupar toda a largura disponível*/
+  margin-bottom: 8px;
+  /*Adiciona espaçamento abaixo do rótulo*/
+  font-weight: 600;
+  /*Deixa o texto do rótulo em negrito*/
+  color: #2c3e50;
+  /*Define a cor do texto do rótulo*/
+}
+
+input[type="number"] {
+  width: 100%;
+  /*Faz o campo de entrada ocupar toda a largura disponível*/
+  padding: 10px;
+  /*Adiciona espaçamento interno ao campo de entrada*/
+  border: 1px solid #bdc3c7;
+  /*Define a cor da borda do campo de entrada*/
+  border-radius: 6px;
+  /*Arredonda os cantos do campo de entrada*/
+  font-size: 16px;
+  /*Define o tamanho da fonte do campo de entrada*/
+  transition: border-color 0.3s ease;
+  /*Adiciona uma transição suave para a cor da borda ao focar*/
+}
+
+input[type="number"]:focus {
+  border-color: #3498db;
+  /*Muda a cor da borda ao focar no campo de entrada*/
+  outline: none;
+  /*Remove o contorno padrão ao focar*/
+}
+
+button {
+  background-color: #3498db;
+  /*Define a cor de fundo do botão*/
+  color: white;
+  /*Define a cor do texto do botão*/
+  padding: 12px;
+  /*Adiciona espaçamento interno ao botão*/
+  border: none;
+  /*Remove a borda padrão do botão*/
+  border-radius: 6px;
+  /*Arredonda os cantos do botão*/
+  cursor: pointer;
+  /*Muda o cursor para indicar que o botão é clicável*/
+  width: 100%;
+  /*Faz o botão ocupar toda a largura disponível*/
+  font-size: 17px;
+  /*Define o tamanho da fonte do botão*/
+  font-weight: bold;
+  /*Deixa o texto do botão em negrito*/
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  /*Adiciona transições suaves para a cor de fundo e transformação ao passar o mouse*/
+}
+
+button:hover {
+  background-color: #2980b9;
+  /*Muda a cor de fundo do botão ao passar o mouse*/
+  transform: scale(1.02);
+  /*Adiciona um leve aumento de tamanho ao passar o mouse*/
+}
+
+.resultado {
+  margin-top: 25px;
+  /*Adiciona espaçamento acima do contêiner de resultados*/
+  padding: 20px;
+  /*Adiciona espaçamento interno ao contêiner de resultados*/
+  background-color: #ffffff;
+  /*Define a cor de fundo do contêiner de resultados*/
+  border-left: 5px solid #3498db;
+  /*Adiciona uma borda colorida à esquerda do contêiner de resultados*/
+  border-radius: 8px;
+  /*Arredonda os cantos do contêiner de resultados*/
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  /*Adiciona uma sombra sutil ao contêiner de resultados*/
+  color: #2c3e50;
+  /*Define a cor do texto do contêiner de resultados*/
+  font-size: 16px;
+  /*Define o tamanho da fonte do contêiner de resultados*/
+}
